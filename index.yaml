@@ -3,6 +3,21 @@ entries:
   adguardhome-sync:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.473142+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''adguardhome-sync'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/adguardhome-sync'
+    digest: 5fbb514e156f06df0e7e4bb817e9e002c0732afb31763d9af3f7eed0aa2054ae
+    name: adguardhome-sync
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/adguardhome-sync-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:19.574859+02:00"
     dependencies:
     - name: base-chart
@@ -92,6 +107,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/adguardhome-sync-0.2.1.tgz
     version: 0.2.1
   airsonic-advanced:
+  - apiVersion: v2
+    appVersion: "2024-12-21"
+    created: "2026-12-11T00:37:10.479708+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''airsonic-advanced'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/airsonic-advanced'
+    digest: 6cfca0e0703e4b5bb6d57c72bc8bd33f93d45852720ae586bd84018c2932b908
+    name: airsonic-advanced
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/airsonic-advanced-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-12-21"
     created: "2026-08-04T19:13:19.581265+02:00"
@@ -184,6 +214,21 @@ entries:
     version: 0.2.1
   altus:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.48355+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''altus'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/altus'
+    digest: 2bd9cb15378ec840657e090bc0c20d183fbbde5f45b918f5273a17195e577b6a
+    name: altus
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/altus-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.583915+02:00"
     dependencies:
@@ -229,6 +274,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/altus-2026.7.29.tgz
     version: 2026.7.29
   apprise-api:
+  - apiVersion: v2
+    appVersion: "2025-07-05"
+    created: "2026-12-11T00:37:10.489221+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''apprise-api'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/apprise-api'
+    digest: 9dc3b206b9cb2cd5d08b5d48d0be7ee3ac28069e512fab31fcb6f46b700fc429
+    name: apprise-api
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/apprise-api-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-07-05"
     created: "2026-08-04T19:13:19.589156+02:00"
@@ -321,6 +381,21 @@ entries:
     version: 0.2.1
   ardour:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.492988+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ardour'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/ardour'
+    digest: 2e7102f8698ad9bf8abd7db308847e751e714f57765de8452d840aa3be3e4a11
+    name: ardour
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ardour-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.591702+02:00"
     dependencies:
@@ -366,6 +441,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/ardour-2026.7.29.tgz
     version: 2026.7.29
   audacity:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.498257+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''audacity'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/audacity'
+    digest: d5d4a797e95f542ce1b9ad9698409ff34e963ce0f679e6a65363b58720b9e33d
+    name: audacity
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/audacity-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-29"
     created: "2026-08-04T19:13:19.597104+02:00"
@@ -456,7 +546,38 @@ entries:
     urls:
     - https://ekavallieri.github.io/public-helm-charts/audacity-0.2.1.tgz
     version: 0.2.1
+  audiosilo:
+  - apiVersion: v2
+    appVersion: "2026-10-09"
+    created: "2026-12-11T00:37:10.5012+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''audiosilo'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/audiosilo'
+    digest: de3607a89f5166f8d98b8741c0515120ff87a3549fbd2e8f937b61cecfe62dc0
+    name: audiosilo
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/audiosilo-2026.12.11.tgz
+    version: 2026.12.11
   azahar:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.501871+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''azahar'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/azahar'
+    digest: bd40a548db9528e6810f3586b8e8c1f6bf6d742b8ee8b53d650fc04f9f5f4382
+    name: azahar
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/azahar-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-05"
     created: "2026-08-04T19:13:19.599804+02:00"
@@ -503,6 +624,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/azahar-2026.7.29.tgz
     version: 2026.7.29
   babybuddy:
+  - apiVersion: v2
+    appVersion: "2026-07-21"
+    created: "2026-12-11T00:37:10.507331+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''babybuddy'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/babybuddy'
+    digest: 0da3da8eb788cfc4621721629f3ab2b932abedced07a32fc2be0675f76327e06
+    name: babybuddy
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/babybuddy-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-21"
     created: "2026-08-04T19:13:19.605469+02:00"
@@ -595,6 +731,21 @@ entries:
     version: 0.2.1
   bambustudio:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.510288+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''bambustudio'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/bambustudio'
+    digest: ca8b3e7322a1ee7a6731b5a4d46bf9f9a9a1a245769d1f7750518d6bb273ba6b
+    name: bambustudio
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/bambustudio-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-29"
     created: "2026-08-04T19:13:19.608286+02:00"
     dependencies:
@@ -640,6 +791,19 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/bambustudio-2026.7.29.tgz
     version: 2026.7.29
   base-chart:
+  - apiVersion: v2
+    appVersion: 1.0.0
+    created: "2026-12-11T00:37:10.515812+01:00"
+    description: A Helm chart for Kubernetes
+    digest: 01ea48600e8760d9d31b4139a960f82c21f643de2d595c3643cc74a179640a9e
+    maintainers:
+    - name: ganniterix
+      url: https://github.com/ganniterix
+    name: base-chart
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/base-chart-0.5.0.tgz
+    version: 0.5.0
   - apiVersion: v2
     appVersion: 1.0.0
     created: "2026-08-04T19:13:19.610775+02:00"
@@ -693,6 +857,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/base-chart-0.4.1.tgz
     version: 0.4.1
   bazarr:
+  - apiVersion: v2
+    appVersion: "2025-12-28"
+    created: "2026-12-11T00:37:10.519244+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''bazarr'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/bazarr'
+    digest: cc47be23411e1787d6a1901e86f62457760cbaf16a3aebfcefc9af97e2c9eae3
+    name: bazarr
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/bazarr-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-12-28"
     created: "2026-08-04T19:13:19.616065+02:00"
@@ -786,6 +965,21 @@ entries:
   beets:
   - apiVersion: v2
     appVersion: "2026-02-01"
+    created: "2026-12-11T00:37:10.52526+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''beets'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/beets'
+    digest: 71ed06f51aabe95aa3f20df3f8c2b29fc054af61bbcaca305a7371c280068eb9
+    name: beets
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/beets-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-02-01"
     created: "2026-08-04T19:13:19.621621+02:00"
     dependencies:
     - name: base-chart
@@ -876,6 +1070,21 @@ entries:
     version: 0.2.1
   bitcoin-knots:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.528254+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''bitcoin-knots'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/bitcoin-knots'
+    digest: 2560836acc53868c522ebdd699d24a686b863a75388faa24f031bed85f45ae21
+    name: bitcoin-knots
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/bitcoin-knots-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.624269+02:00"
     dependencies:
@@ -923,6 +1132,21 @@ entries:
   blade-of-agony:
   - apiVersion: v2
     appVersion: "2026-03-26"
+    created: "2026-12-11T00:37:10.53179+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''blade-of-agony'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/blade-of-agony'
+    digest: 9419f3520909508b26fd01d85d3d759d1eed497b340fc1e3060d3dc95c4a1878
+    name: blade-of-agony
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/blade-of-agony-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-26"
     created: "2026-08-04T19:13:19.626809+02:00"
     dependencies:
     - name: base-chart
@@ -967,6 +1191,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/blade-of-agony-2026.7.29.tgz
     version: 2026.7.29
   blender:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.537093+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''blender'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/blender'
+    digest: 3bab0538ae7fe369cf2694558195cecc7b6a3a2cb8c20d24e0df1b79efa603b9
+    name: blender
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/blender-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:19.632683+02:00"
@@ -1058,6 +1297,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/blender-0.2.1.tgz
     version: 0.2.1
   boinc:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.543053+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''boinc'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/boinc'
+    digest: 7f55bb1c4f6990741a29eeee0e13525172bb853040b363a053c221cf88b40217
+    name: boinc
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/boinc-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:19.638083+02:00"
@@ -1196,6 +1450,21 @@ entries:
     version: 0.2.1
   bookstack:
   - apiVersion: v2
+    appVersion: "2026-10-28"
+    created: "2026-12-11T00:37:10.551671+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''bookstack'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/bookstack'
+    digest: 26f9ca38878e8ef0e8e478e4f5e4395af6f2d3724fa3fe4bf010f9e821fc65e0
+    name: bookstack
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/bookstack-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:19.681006+02:00"
     dependencies:
@@ -1286,6 +1555,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/bookstack-0.2.1.tgz
     version: 0.2.1
   brave:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.554548+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''brave'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/brave'
+    digest: 85de610f3f15d8586b2f6eefebc2ab9ac46cf610cfca5c353f4b5202163e2b6b
+    name: brave
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/brave-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-20"
     created: "2026-08-04T19:13:19.684254+02:00"
@@ -1424,6 +1708,21 @@ entries:
     version: 0.2.1
   calibre:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.564552+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''calibre'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/calibre'
+    digest: b0da18104810db7cfc61772807702faa20792168c60e2871de90027e82d56fb8
+    name: calibre
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/calibre-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:19.696874+02:00"
     dependencies:
@@ -1516,6 +1815,21 @@ entries:
   calibre-web:
   - apiVersion: v2
     appVersion: "2025-10-28"
+    created: "2026-12-11T00:37:10.569254+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''calibre-web'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/calibre-web'
+    digest: fece071353374d4e958f1ac36b6c112e30ab44c1eb5e83f29be98d80768f9e56
+    name: calibre-web
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/calibre-web-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-10-28"
     created: "2026-08-04T19:13:19.702158+02:00"
     dependencies:
     - name: base-chart
@@ -1606,6 +1920,21 @@ entries:
     version: 0.2.1
   calligra:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.572147+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''calligra'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/calligra'
+    digest: a40992e26aadc78d990becbbe4f88ce749325af8a858ce79dffcf4cb0ce29939
+    name: calligra
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/calligra-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-30"
     created: "2026-08-04T19:13:19.705198+02:00"
     dependencies:
@@ -1651,6 +1980,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/calligra-2026.7.29.tgz
     version: 2026.7.29
   changedetection.io:
+  - apiVersion: v2
+    appVersion: "2026-12-01"
+    created: "2026-12-11T00:37:10.577138+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''changedetection.io'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/changedetection.io'
+    digest: 2e2d433921e0290d35d4f3e77d081274cf387d4c1266b8decae2869ae94d229d
+    name: changedetection.io
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/changedetection.io-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-02-18"
     created: "2026-08-04T19:13:19.710911+02:00"
@@ -1744,6 +2088,21 @@ entries:
   chrome:
   - apiVersion: v2
     appVersion: "2026-07-27"
+    created: "2026-12-11T00:37:10.579682+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''chrome'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/chrome'
+    digest: 4b4f4e4ddfe8d9d3a9a7601db77f505bde880abb63309f0671205c67c9d1aa56
+    name: chrome
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/chrome-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-27"
     created: "2026-08-04T19:13:19.713584+02:00"
     dependencies:
     - name: base-chart
@@ -1788,6 +2147,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/chrome-2026.7.29.tgz
     version: 2026.7.29
   chromium:
+  - apiVersion: v2
+    appVersion: "2026-07-04"
+    created: "2026-12-11T00:37:10.586843+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''chromium'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/chromium'
+    digest: 501f4631b3b5bdfaee4bfb6ca5c808881aac630485775fa23c0ad5a0277ee81b
+    name: chromium
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/chromium-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:19.718817+02:00"
@@ -1879,6 +2253,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/chromium-0.2.1.tgz
     version: 0.2.1
   code-server:
+  - apiVersion: v2
+    appVersion: "2026-09-20"
+    created: "2026-12-11T00:37:10.592348+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''code-server'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/code-server'
+    digest: 3a4d598e3c2ff24b253a1d9f39521a261de980f96f7781b6a77071f3235d9b75
+    name: code-server
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/code-server-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-17"
     created: "2026-08-04T19:13:19.724421+02:00"
@@ -1972,6 +2361,21 @@ entries:
   cops:
   - apiVersion: v2
     appVersion: "2026-07-21"
+    created: "2026-12-11T00:37:10.597551+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''cops'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/cops'
+    digest: e557ff4b16216486c00c3aa0038ff085c4e2528f9c949d41bcc3aade8e8bc2d6
+    name: cops
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/cops-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-21"
     created: "2026-08-04T19:13:19.727762+02:00"
     dependencies:
     - name: base-chart
@@ -2030,7 +2434,38 @@ entries:
     urls:
     - https://ekavallieri.github.io/public-helm-charts/cops-0.2.1.tgz
     version: 0.2.1
+  craft-apps:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.598968+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''craft-apps'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/craft-apps'
+    digest: 8e92e67e70a131ec17c3a2f0e4eac76aee62fa6024dafb9e487d5c2f31de2e1d
+    name: craft-apps
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/craft-apps-2026.12.11.tgz
+    version: 2026.12.11
   cura:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.599598+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''cura'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/cura'
+    digest: 61caff5d06ce249ab5d4ab2e08441fc77a16fc8cb0a6c4f0acff3a5a71ac8a38
+    name: cura
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/cura-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:19.730521+02:00"
@@ -2123,6 +2558,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/daapd-0.2.1.tgz
     version: 0.2.1
   darktable:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.606612+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''darktable'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/darktable'
+    digest: 2ddbe1c475a431f83b05fa179c7fadd3a472417d137cc8ac1eeb02927487804c
+    name: darktable
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/darktable-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.740379+02:00"
@@ -2307,6 +2757,21 @@ entries:
   ddclient:
   - apiVersion: v2
     appVersion: "2025-07-10"
+    created: "2026-12-11T00:37:10.615389+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ddclient'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/ddclient'
+    digest: 13128c12075f5d3d1f75adc7e2211dafae7c9b3ce6bb2ac8c6f655411a1df94d
+    name: ddclient
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ddclient-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-07-10"
     created: "2026-08-04T19:13:19.75016+02:00"
     dependencies:
     - name: base-chart
@@ -2396,6 +2861,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/ddclient-0.2.1.tgz
     version: 0.2.1
   deluge:
+  - apiVersion: v2
+    appVersion: "2026-09-27"
+    created: "2026-12-11T00:37:10.620352+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''deluge'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/deluge'
+    digest: 3324184461326ca2e14df79376118a9cff91953cc1d8f2b722d89a55683a206d
+    name: deluge
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/deluge-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-02"
     created: "2026-08-04T19:13:19.755507+02:00"
@@ -2487,6 +2967,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/deluge-0.2.1.tgz
     version: 0.2.1
   digikam:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.625454+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''digikam'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/digikam'
+    digest: c927733a65b6c35576652af61649bf45a1c04c841a92be8d93ef943b9c0b3723
+    name: digikam
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/digikam-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.761224+02:00"
@@ -2625,6 +3120,21 @@ entries:
     version: 0.2.1
   diskover:
   - apiVersion: v2
+    appVersion: "2026-11-19"
+    created: "2026-12-11T00:37:10.632516+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''diskover'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/diskover'
+    digest: 205f067e2cb329f7df380a85dd663307ce707f08750d919ee5969c2161ef6398
+    name: diskover
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/diskover-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2024-09-06"
     created: "2026-08-04T19:13:19.769178+02:00"
     dependencies:
@@ -2717,6 +3227,21 @@ entries:
   dogwalk:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:10.635789+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''dogwalk'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/dogwalk'
+    digest: ceb275843d128b022f3f9f8e873fffa41c4bbc266db99fe7de2308231b068285
+    name: dogwalk
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/dogwalk-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:19.771623+02:00"
     dependencies:
     - name: base-chart
@@ -2761,6 +3286,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/dogwalk-2026.7.29.tgz
     version: 2026.7.29
   dokuwiki:
+  - apiVersion: v2
+    appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:10.640648+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''dokuwiki'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/dokuwiki'
+    digest: ebbc8cdd30584a7128a915db81fbdfd265c264dca17e910f6ae2044ff8546a7d
+    name: dokuwiki
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/dokuwiki-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-14"
     created: "2026-08-04T19:13:19.776626+02:00"
@@ -2852,6 +3392,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/dokuwiki-0.2.1.tgz
     version: 0.2.1
   dolphin:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.643366+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''dolphin'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/dolphin'
+    digest: 4ddda69c261dcc4818df545f0c09e9f3719e30e1e1313d05d661c8dceeef01e4
+    name: dolphin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/dolphin-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-06"
     created: "2026-08-04T19:13:19.780774+02:00"
@@ -2992,6 +3547,21 @@ entries:
   doplarr-rs:
   - apiVersion: v2
     appVersion: "2026-06-22"
+    created: "2026-12-11T00:37:10.650505+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''doplarr-rs'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/doplarr-rs'
+    digest: 3c7f88fea049f5a4431cdf42df452daa2cb0876212839f6539a18675a408a89a
+    name: doplarr-rs
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/doplarr-rs-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-06-22"
     created: "2026-08-04T19:13:19.788892+02:00"
     dependencies:
     - name: base-chart
@@ -3038,6 +3608,21 @@ entries:
   dosbox-staging:
   - apiVersion: v2
     appVersion: "2026-03-05"
+    created: "2026-12-11T00:37:10.653342+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''dosbox-staging'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/dosbox-staging'
+    digest: a4e3564723f6749ed5562eee2374ad9995ec8b14b0235b229517ab8dfa989a79
+    name: dosbox-staging
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/dosbox-staging-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-05"
     created: "2026-08-04T19:13:19.791704+02:00"
     dependencies:
     - name: base-chart
@@ -3082,6 +3667,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/dosbox-staging-2026.7.29.tgz
     version: 2026.7.29
   doublecommander:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.657748+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''doublecommander'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/doublecommander'
+    digest: 98aa9cb92772fdf6ca74d77fead6b43613c37dde5960942a51a635fc885aa836
+    name: doublecommander
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/doublecommander-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.797317+02:00"
@@ -3175,6 +3775,21 @@ entries:
   duckdns:
   - apiVersion: v2
     appVersion: "2026-07-15"
+    created: "2026-12-11T00:37:10.662917+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''duckdns'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/duckdns'
+    digest: 9fb560791c311c506464d3a5b02d34de13d1f6a23751b366ea5050dbc4085b30
+    name: duckdns
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/duckdns-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-15"
     created: "2026-08-04T19:13:19.801985+02:00"
     dependencies:
     - name: base-chart
@@ -3266,6 +3881,21 @@ entries:
   duckstation:
   - apiVersion: v2
     appVersion: "2026-03-05"
+    created: "2026-12-11T00:37:10.665893+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''duckstation'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/duckstation'
+    digest: 4cef674711ef36f5379044b8878a1b305611d874caa543a84a51205215258d6a
+    name: duckstation
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/duckstation-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-05"
     created: "2026-08-04T19:13:19.80493+02:00"
     dependencies:
     - name: base-chart
@@ -3310,6 +3940,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/duckstation-2026.7.29.tgz
     version: 2026.7.29
   duplicati:
+  - apiVersion: v2
+    appVersion: "2026-09-03"
+    created: "2026-12-11T00:37:10.670451+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''duplicati'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/duplicati'
+    digest: 359409bf32b26a2d2e9c7e2923307a60bc17605e8c1222395f0f7ada0369f29d
+    name: duplicati
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/duplicati-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-01-31"
     created: "2026-08-04T19:13:19.810152+02:00"
@@ -3402,6 +4047,21 @@ entries:
     version: 0.2.1
   eden:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.673788+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''eden'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/eden'
+    digest: e8f8e91cb3dc1f9fbea08f5beac5c3e119b051cf8a153dec01aa0c9a60c238f8
+    name: eden
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/eden-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-30"
     created: "2026-08-04T19:13:19.8127+02:00"
     dependencies:
@@ -3447,6 +4107,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/eden-2026.7.29.tgz
     version: 2026.7.29
   emby:
+  - apiVersion: v2
+    appVersion: "2026-09-11"
+    created: "2026-12-11T00:37:10.679068+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''emby'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/emby'
+    digest: ba3c5048345bd3111729dfc5d92de3fd11c9e704b2d6332c635c4c8aae388daa
+    name: emby
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/emby-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-14"
     created: "2026-08-04T19:13:19.817796+02:00"
@@ -3693,6 +4368,21 @@ entries:
   fail2ban:
   - apiVersion: v2
     appVersion: "2025-02-11"
+    created: "2026-12-11T00:37:10.690396+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''fail2ban'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/fail2ban'
+    digest: 08a445926227ad52d73a04163c5ef3ee579c4b1720ac91605a753a4bae3f8dea
+    name: fail2ban
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/fail2ban-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-02-11"
     created: "2026-08-04T19:13:19.831301+02:00"
     dependencies:
     - name: base-chart
@@ -3782,6 +4472,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/fail2ban-0.2.1.tgz
     version: 0.2.1
   faster-whisper:
+  - apiVersion: v2
+    appVersion: "2026-10-05"
+    created: "2026-12-11T00:37:10.693202+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''faster-whisper'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/faster-whisper'
+    digest: dcdbd811d7879120e7887963dc36c04e998081c46d9c611c7305962bc381f7b0
+    name: faster-whisper
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/faster-whisper-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-01-26"
     created: "2026-08-04T19:13:19.833693+02:00"
@@ -3875,6 +4580,21 @@ entries:
     version: 0.2.1
   ferdium:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.698028+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ferdium'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/ferdium'
+    digest: ab9cf8938b217d98ef5e5c7175309fc2abaffcc2e7e0be8f7f07b9b9a246011b
+    name: ferdium
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ferdium-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.838629+02:00"
     dependencies:
@@ -3920,6 +4640,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/ferdium-2026.7.29.tgz
     version: 2026.7.29
   filezilla:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.702613+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''filezilla'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/filezilla'
+    digest: e4e15b1d8af72eaffc39129c908586775227cd8d6d01ea74f2b2416c612035fd
+    name: filezilla
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/filezilla-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-20"
     created: "2026-08-04T19:13:19.84325+02:00"
@@ -4011,6 +4746,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/filezilla-0.2.1.tgz
     version: 0.2.1
   firefox:
+  - apiVersion: v2
+    appVersion: "2026-07-04"
+    created: "2026-12-11T00:37:10.707737+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''firefox'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/firefox'
+    digest: 94348f1dac3ecad3ef6fd7ab2d39a90d43536fbe22069962709a645bb92ce523
+    name: firefox
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/firefox-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:19.848909+02:00"
@@ -4149,6 +4899,21 @@ entries:
     version: 0.2.1
   flexget:
   - apiVersion: v2
+    appVersion: "2026-11-24"
+    created: "2026-12-11T00:37:10.714748+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''flexget'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/flexget'
+    digest: 5dff62e1d4b9ba826c24447054f7e35dc54b83049b14ed3b7c0b4004b39533c3
+    name: flexget
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/flexget-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2025-11-10"
     created: "2026-08-04T19:13:19.856159+02:00"
     dependencies:
@@ -4241,6 +5006,21 @@ entries:
   flycast:
   - apiVersion: v2
     appVersion: "2026-03-05"
+    created: "2026-12-11T00:37:10.718097+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''flycast'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/flycast'
+    digest: 57d85e23e7afc38b5700e079f4b42ad654c147555899b5ce28fc28d7c7d961af
+    name: flycast
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/flycast-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-05"
     created: "2026-08-04T19:13:19.859291+02:00"
     dependencies:
     - name: base-chart
@@ -4285,6 +5065,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/flycast-2026.7.29.tgz
     version: 2026.7.29
   foldingathome:
+  - apiVersion: v2
+    appVersion: "2024-08-10"
+    created: "2026-12-11T00:37:10.723254+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''foldingathome'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/foldingathome'
+    digest: d82fa661c2d3c27c4fd4917ffc15db65481f641bc7116d3c123f6b21557df290
+    name: foldingathome
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/foldingathome-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-08-10"
     created: "2026-08-04T19:13:19.86653+02:00"
@@ -4377,6 +5172,21 @@ entries:
     version: 0.2.1
   freecad:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.72601+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''freecad'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/freecad'
+    digest: 8247e9cd3017f41f8fe09f1115ea5c86423a67ff59543594d1898c606c05bc2f
+    name: freecad
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/freecad-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:19.869551+02:00"
     dependencies:
@@ -4422,6 +5232,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/freecad-2026.7.29.tgz
     version: 2026.7.29
   freshrss:
+  - apiVersion: v2
+    appVersion: "2026-07-21"
+    created: "2026-12-11T00:37:10.731195+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''freshrss'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/freshrss'
+    digest: f1a74c4b5ffd6d99c05d6b92ccc7000ef139029ecf80b77fbc737ceabbaca74c
+    name: freshrss
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/freshrss-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-21"
     created: "2026-08-04T19:13:19.87415+02:00"
@@ -4514,6 +5339,21 @@ entries:
     version: 0.2.1
   gimp:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.733815+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''gimp'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/gimp'
+    digest: cb1c9211bf0c25669a68e9894a646a5d4de0b1bd5c0c1658ef02ea5e7c38ad69
+    name: gimp
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/gimp-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-24"
     created: "2026-08-04T19:13:19.877064+02:00"
     dependencies:
@@ -4559,6 +5399,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/gimp-2026.7.29.tgz
     version: 2026.7.29
   github-desktop:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.739127+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''github-desktop'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/github-desktop'
+    digest: 531e6a8df8808b993630e5a46db239babe2adbb57c8e5c88b5f973f390d6d0e1
+    name: github-desktop
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/github-desktop-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.882068+02:00"
@@ -4651,6 +5506,21 @@ entries:
     version: 0.2.1
   gitqlient:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.744166+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''gitqlient'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/gitqlient'
+    digest: e1e86d2d468772023683d8bea58b4c3c38baf21f29559873430eebd2388dcc9c
+    name: gitqlient
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/gitqlient-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:19.887069+02:00"
     dependencies:
@@ -4742,6 +5612,21 @@ entries:
     version: 0.2.1
   grav:
   - apiVersion: v2
+    appVersion: "2026-11-15"
+    created: "2026-12-11T00:37:10.749945+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''grav'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/grav'
+    digest: fc8ba5328cfc3ad4ce94e781035d3bac08e6519e13d987cbbd4ad46409fa2d03
+    name: grav
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/grav-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-27"
     created: "2026-08-04T19:13:19.898067+02:00"
     dependencies:
@@ -4832,6 +5717,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/grav-0.2.1.tgz
     version: 0.2.1
   grocy:
+  - apiVersion: v2
+    appVersion: "2026-10-21"
+    created: "2026-12-11T00:37:10.75449+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''grocy'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/grocy'
+    digest: b0ce52f1cc2f21e5ef086c6f9f94d8a8a29d4620546035fcc85c8b61485b7ecb
+    name: grocy
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/grocy-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-07"
     created: "2026-08-04T19:13:19.905705+02:00"
@@ -4925,6 +5825,21 @@ entries:
   gzdoom:
   - apiVersion: v2
     appVersion: "2026-04-19"
+    created: "2026-12-11T00:37:10.757757+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''gzdoom'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/gzdoom'
+    digest: 2489737c00d832144972ae1a7feebd6312d627da88339a4fac79c14a27a17552
+    name: gzdoom
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/gzdoom-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-04-19"
     created: "2026-08-04T19:13:19.908152+02:00"
     dependencies:
     - name: base-chart
@@ -4969,6 +5884,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/gzdoom-2026.7.29.tgz
     version: 2026.7.29
   habridge:
+  - apiVersion: v2
+    appVersion: "2026-11-15"
+    created: "2026-12-11T00:37:10.762865+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''habridge'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/habridge'
+    digest: 858fc9cc44f660b92cfde5e1aa158bea158a37ffb4fbed81ce98f42f2e3407b0
+    name: habridge
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/habridge-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-06-27"
     created: "2026-08-04T19:13:19.913503+02:00"
@@ -5060,6 +5990,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/habridge-0.2.1.tgz
     version: 0.2.1
   handbrake:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.765636+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''handbrake'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/handbrake'
+    digest: 8c5e158219d320e81e509d9ae1506d097bdecbcad1f127125144c1e4353c2f0c
+    name: handbrake
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/handbrake-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.916145+02:00"
@@ -5153,6 +6098,21 @@ entries:
     version: 0.2.1
   healthchecks:
   - apiVersion: v2
+    appVersion: "2026-11-27"
+    created: "2026-12-11T00:37:10.772895+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''healthchecks'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/healthchecks'
+    digest: 70f7a65451bf21d121fea56a92308a1c51197eea6d644c32f9b8522796bf30ca
+    name: healthchecks
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/healthchecks-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:19.924085+02:00"
     dependencies:
@@ -5243,6 +6203,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/healthchecks-0.2.1.tgz
     version: 0.2.1
   hedgedoc:
+  - apiVersion: v2
+    appVersion: "2026-07-29"
+    created: "2026-12-11T00:37:10.778348+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''hedgedoc'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/hedgedoc'
+    digest: adfeec62f4652f7f1b391015cb31146ecde09bf3085ac167a9eac2b576829736
+    name: hedgedoc
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/hedgedoc-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-29"
     created: "2026-08-04T19:13:19.930019+02:00"
@@ -5336,6 +6311,21 @@ entries:
   heimdall:
   - apiVersion: v2
     appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:10.783614+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''heimdall'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/heimdall'
+    digest: ba5da27636912e832c2c133685ba6699a30118f66eae6e181eb3a4e8645410b5
+    name: heimdall
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/heimdall-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-14"
     created: "2026-08-04T19:13:19.935479+02:00"
     dependencies:
     - name: base-chart
@@ -5426,6 +6416,21 @@ entries:
     version: 0.2.1
   helium:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.786307+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''helium'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/helium'
+    digest: f8c7a4cf2cab7290daa1c39d8265503af186c5114c55c9a1da4a19d1772b569f
+    name: helium
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/helium-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-15"
     created: "2026-08-04T19:13:19.938446+02:00"
     dependencies:
@@ -5471,6 +6476,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/helium-2026.7.29.tgz
     version: 2026.7.29
   hishtory-server:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.791395+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''hishtory-server'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/hishtory-server'
+    digest: e2a7cc3f3b33eeb08bd5da658e09d5d00c2083d3bb63203bb121e034a5aa75fa
+    name: hishtory-server
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/hishtory-server-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:19.944397+02:00"
@@ -5562,6 +6582,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/hishtory-server-0.2.1.tgz
     version: 0.2.1
   homeassistant:
+  - apiVersion: v2
+    appVersion: "2026-07-02"
+    created: "2026-12-11T00:37:10.796548+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''homeassistant'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/homeassistant'
+    digest: 2e648026faedc1bddb7beaa42ae88ae1c298cf8b05ca4be96a4d5018bda4c958
+    name: homeassistant
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/homeassistant-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-02"
     created: "2026-08-04T19:13:19.94981+02:00"
@@ -5745,6 +6780,21 @@ entries:
     version: 0.2.1
   inkscape:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.803741+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''inkscape'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/inkscape'
+    digest: b2a653145a65f4a9121eebc8dfb3c5c386719bc15d68a6629f6576a9f4132a97
+    name: inkscape
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/inkscape-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:19.958932+02:00"
     dependencies:
@@ -5791,6 +6841,21 @@ entries:
     version: 2026.7.29
   intellij-idea:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.806424+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''intellij-idea'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/intellij-idea'
+    digest: 481fc471bb2731cfd418337282d4919add572be31b0e6cb5692105199f118702
+    name: intellij-idea
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/intellij-idea-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-05-18"
     created: "2026-08-04T19:13:19.96141+02:00"
     dependencies:
@@ -5836,6 +6901,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/intellij-idea-2026.7.29.tgz
     version: 2026.7.29
   jackett:
+  - apiVersion: v2
+    appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:10.811811+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''jackett'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/jackett'
+    digest: a6269e7566d11957dafaad5233de63578c5e17517abbcd5eae4a545f00f0a3dc
+    name: jackett
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/jackett-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-14"
     created: "2026-08-04T19:13:19.966333+02:00"
@@ -5929,6 +7009,21 @@ entries:
   jellyfin:
   - apiVersion: v2
     appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:10.817302+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''jellyfin'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/jellyfin'
+    digest: dedce9038c32063e0d640898bec325b764e2563a16dfe6993387929bc16f753c
+    name: jellyfin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/jellyfin-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-14"
     created: "2026-08-04T19:13:19.972054+02:00"
     dependencies:
     - name: base-chart
@@ -6019,6 +7114,21 @@ entries:
     version: 0.2.1
   joplin:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.820096+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''joplin'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/joplin'
+    digest: e3f3e411d5618e379c13c45656d9ec62527b175a94fe782430cd65645cd19317
+    name: joplin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/joplin-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:19.974596+02:00"
     dependencies:
@@ -6065,6 +7175,21 @@ entries:
     version: 2026.7.29
   kali-linux:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.823343+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kali-linux'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/kali-linux'
+    digest: 1d52d018de1c101aacff7ae4df5d75ba37bb98d7d2a022c63c4785e072c3639f
+    name: kali-linux
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kali-linux-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:19.977066+02:00"
     dependencies:
@@ -6110,6 +7235,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/kali-linux-2026.7.29.tgz
     version: 2026.7.29
   kasm:
+  - apiVersion: v2
+    appVersion: "2026-11-17"
+    created: "2026-12-11T00:37:10.827996+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kasm'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/kasm'
+    digest: cb26e605ee19a8e1c075b48ddb02724aecb7485f9b9d3f3a1412c48a2af81339
+    name: kasm
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kasm-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-16"
     created: "2026-08-04T19:13:19.982306+02:00"
@@ -6202,6 +7342,21 @@ entries:
     version: 0.2.1
   kavita:
   - apiVersion: v2
+    appVersion: "2026-09-11"
+    created: "2026-12-11T00:37:10.833184+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kavita'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/kavita'
+    digest: f6eaaff84e27698c1c41267a9a16ba163ff2924ab402bb9bd278eba2aa958c85
+    name: kavita
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kavita-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2025-07-05"
     created: "2026-08-04T19:13:19.987107+02:00"
     dependencies:
@@ -6292,6 +7447,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/kavita-0.2.1.tgz
     version: 0.2.1
   kdenlive:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.838415+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kdenlive'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/kdenlive'
+    digest: 458e6792762cf4424984b2770d62d29f21bf85e1c184caadbab786157458c7a8
+    name: kdenlive
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kdenlive-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:19.992151+02:00"
@@ -6384,6 +7554,21 @@ entries:
     version: 0.2.1
   keepassxc:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.841142+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''keepassxc'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/keepassxc'
+    digest: 24c3adce6d20c64c95d098d53fa327232023af2d7bd53da7206671ad03a39ab3
+    name: keepassxc
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/keepassxc-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:19.99454+02:00"
     dependencies:
@@ -6430,6 +7615,21 @@ entries:
     version: 2026.7.29
   kicad:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.844398+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kicad'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/kicad'
+    digest: f143dfd391bde874f11369235e2d34386d5b5b332411a72dd1d168c67609cfe4
+    name: kicad
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kicad-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:19.997428+02:00"
     dependencies:
@@ -6475,6 +7675,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/kicad-2026.7.29.tgz
     version: 2026.7.29
   kimai:
+  - apiVersion: v2
+    appVersion: "2027-07-04"
+    created: "2026-12-11T00:37:10.849102+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kimai'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/kimai'
+    digest: 33df0bec90d9d7c6bb376b7d14679888df96662b74cb29dad5f79fbbdcd0b4ef
+    name: kimai
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kimai-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2027-07-04"
     created: "2026-08-04T19:13:20.00241+02:00"
@@ -6568,6 +7783,21 @@ entries:
   kometa:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.852448+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''kometa'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/kometa'
+    digest: 54cad66539e3a7db20c61ec981fea18cfd4bc8019b8bc1975d3142efe562e8f4
+    name: kometa
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/kometa-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.005484+02:00"
     dependencies:
     - name: base-chart
@@ -6612,6 +7842,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/kometa-2026.7.29.tgz
     version: 2026.7.29
   krita:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.854974+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''krita'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/krita'
+    digest: bae582ddf2759f1793d403e70b56ebf1b2f6313708628c2d0b7bb46e46f0035e
+    name: krita
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/krita-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:20.007895+02:00"
@@ -6658,6 +7903,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/krita-2026.7.29.tgz
     version: 2026.7.29
   lazylibrarian:
+  - apiVersion: v2
+    appVersion: "2026-10-29"
+    created: "2026-12-11T00:37:10.860144+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''lazylibrarian'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/lazylibrarian'
+    digest: 95efaf51a3e35b2125d3d04beb900746a9c90511c7670660041332f1cd7401fa
+    name: lazylibrarian
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/lazylibrarian-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-08-14"
     created: "2026-08-04T19:13:20.012877+02:00"
@@ -6751,6 +8011,21 @@ entries:
   ldap-auth:
   - apiVersion: v2
     appVersion: "2026-07-17"
+    created: "2026-12-11T00:37:10.865145+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ldap-auth'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/ldap-auth'
+    digest: 77e3e105b83487c18a81c53dcc34a7546ffe12c49ff101af595c708c31f433c3
+    name: ldap-auth
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ldap-auth-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-17"
     created: "2026-08-04T19:13:20.019191+02:00"
     dependencies:
     - name: base-chart
@@ -6840,6 +8115,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/ldap-auth-0.2.1.tgz
     version: 0.2.1
   libreoffice:
+  - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.87018+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''libreoffice'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/libreoffice'
+    digest: f7856ce92c6d2ad487feab7b0eb9c1bd6e5728b243a1826dc2e093546ed42be0
+    name: libreoffice
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/libreoffice-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.024693+02:00"
@@ -6933,6 +8223,21 @@ entries:
   librespeed:
   - apiVersion: v2
     appVersion: "2026-07-29"
+    created: "2026-12-11T00:37:10.874908+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''librespeed'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/librespeed'
+    digest: 84551121f88de7c525977ae7c3f78e5704290d7944549e9b6666af024ee189ba
+    name: librespeed
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/librespeed-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-29"
     created: "2026-08-04T19:13:20.02959+02:00"
     dependencies:
     - name: base-chart
@@ -7024,6 +8329,21 @@ entries:
   librewolf:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:10.878232+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''librewolf'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/librewolf'
+    digest: 4131b54adf5300c13c27ff5f36553a799732ba4f33e6b9b8e3546e548f2a7b97
+    name: librewolf
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/librewolf-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.031992+02:00"
     dependencies:
     - name: base-chart
@@ -7068,6 +8388,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/librewolf-2026.7.29.tgz
     version: 2026.7.29
   lidarr:
+  - apiVersion: v2
+    appVersion: "2026-10-19"
+    created: "2026-12-11T00:37:10.883039+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''lidarr'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/lidarr'
+    digest: a79ddd34a28b89d010de2dd0ecfb34e4db57ef0d751fd7425c3da307a749d51f
+    name: lidarr
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/lidarr-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:20.036859+02:00"
@@ -7161,6 +8496,21 @@ entries:
   limnoria:
   - apiVersion: v2
     appVersion: "2025-02-01"
+    created: "2026-12-11T00:37:10.888058+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''limnoria'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/limnoria'
+    digest: a33385d4d867767ba4930081eae3fd1dde9e610eea9a0d7e1cd90772d58d488f
+    name: limnoria
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/limnoria-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-02-01"
     created: "2026-08-04T19:13:20.041738+02:00"
     dependencies:
     - name: base-chart
@@ -7251,6 +8601,21 @@ entries:
     version: 0.2.1
   lm-studio:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.892339+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''lm-studio'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/lm-studio'
+    digest: 174f98fda0aba04ad8967de411a34fa75f175e2c878c1c9a2178c9d5d97d75c2
+    name: lm-studio
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/lm-studio-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-22"
     created: "2026-08-04T19:13:20.044627+02:00"
     dependencies:
@@ -7296,6 +8661,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/lm-studio-2026.7.29.tgz
     version: 2026.7.29
   lollypop:
+  - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:10.896891+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''lollypop'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/lollypop'
+    digest: 9285889587fcab1577bb746edf58982c079b03b1edc7e35b47c1d880c4f0103e
+    name: lollypop
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/lollypop-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.049482+02:00"
@@ -7389,6 +8769,21 @@ entries:
   luanti:
   - apiVersion: v2
     appVersion: "2025-11-03"
+    created: "2026-12-11T00:37:10.900295+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''luanti'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/luanti'
+    digest: 78d08fc5eb95f695d4bc9ca96bf4edf9cdc3b9d620b9e8f122dbb6d551218b22
+    name: luanti
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/luanti-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-11-03"
     created: "2026-08-04T19:13:20.052344+02:00"
     dependencies:
     - name: base-chart
@@ -7433,6 +8828,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/luanti-2026.7.29.tgz
     version: 2026.7.29
   lychee:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.905538+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''lychee'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/lychee'
+    digest: 6abb863e0c6d9a6abb59398c5ce70e0c17837bac46e3f6550f18b7d0d5660b84
+    name: lychee
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/lychee-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.058989+02:00"
@@ -7525,6 +8935,21 @@ entries:
     version: 0.2.1
   mame:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.908295+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mame'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/mame'
+    digest: 44d92ec7748f595be597781de9eca146c9040d39120461b858c644a6adcd4045
+    name: mame
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mame-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-05-04"
     created: "2026-08-04T19:13:20.062955+02:00"
     dependencies:
@@ -7572,6 +8997,21 @@ entries:
   manyfold:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.911418+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''manyfold'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/manyfold'
+    digest: 8bf7f31e8b122ae6bc4f1d3ca0025d31efc9a527df34c342271e4e81bd729792
+    name: manyfold
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/manyfold-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.065596+02:00"
     dependencies:
     - name: base-chart
@@ -7616,6 +9056,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/manyfold-2026.7.29.tgz
     version: 2026.7.29
   mariadb:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.91595+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mariadb'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/mariadb'
+    digest: 9d5bafd30d2367a4adf3ce373f48e55500412238de56f766656919018772371a
+    name: mariadb
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mariadb-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.071018+02:00"
@@ -7707,6 +9162,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/mariadb-0.2.1.tgz
     version: 0.2.1
   mastodon:
+  - apiVersion: v2
+    appVersion: "2026-12-03"
+    created: "2026-12-11T00:37:10.921235+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mastodon'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/mastodon'
+    digest: 763b11d484baa746a1091477f6f7a9933c4c142160ce58ed35309f93e2f0844c
+    name: mastodon
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mastodon-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.076115+02:00"
@@ -7800,6 +9270,21 @@ entries:
   mediaelch:
   - apiVersion: v2
     appVersion: "2026-04-19"
+    created: "2026-12-11T00:37:10.924729+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mediaelch'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/mediaelch'
+    digest: 5d6adf78b27f1e067a147e9a07f87b8ebf53089ca11f50114270091c5c2e0948
+    name: mediaelch
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mediaelch-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-04-19"
     created: "2026-08-04T19:13:20.079+02:00"
     dependencies:
     - name: base-chart
@@ -7844,6 +9329,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/mediaelch-2026.7.29.tgz
     version: 2026.7.29
   medusa:
+  - apiVersion: v2
+    appVersion: "2026-08-16"
+    created: "2026-12-11T00:37:10.929507+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''medusa'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/medusa'
+    digest: 827704d54ccbed0523c844ce3e3fd7a193f3f00828e545ccea67689bb18808b2
+    name: medusa
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/medusa-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-11-10"
     created: "2026-08-04T19:13:20.085229+02:00"
@@ -7935,6 +9435,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/medusa-0.2.1.tgz
     version: 0.2.1
   melonds:
+  - apiVersion: v2
+    appVersion: "2026-09-21"
+    created: "2026-12-11T00:37:10.93271+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''melonds'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/melonds'
+    digest: 99325760e00b644aff433e08a103c3ad2fbbf18d3a296dcd37e31941ca93f142
+    name: melonds
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/melonds-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-05"
     created: "2026-08-04T19:13:20.088144+02:00"
@@ -8029,6 +9544,21 @@ entries:
   minisatip:
   - apiVersion: v2
     appVersion: "2026-02-20"
+    created: "2026-12-11T00:37:10.939796+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''minisatip'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/minisatip'
+    digest: f7bf9d979c4f72f6795d3740e8c28ce3335d73c29f440134178353bce444467c
+    name: minisatip
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/minisatip-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-02-20"
     created: "2026-08-04T19:13:20.095927+02:00"
     dependencies:
     - name: base-chart
@@ -8120,6 +9650,21 @@ entries:
   modmanager:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.942553+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''modmanager'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/modmanager'
+    digest: 52882f36c4e55f9e95f61679d56158054c0d9104e1c134027614a3f26a1c51cc
+    name: modmanager
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/modmanager-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.098581+02:00"
     dependencies:
     - name: base-chart
@@ -8164,6 +9709,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/modmanager-2026.7.29.tgz
     version: 2026.7.29
   modrinth:
+  - apiVersion: v2
+    appVersion: "2026-05-31"
+    created: "2026-12-11T00:37:10.945735+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''modrinth'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/modrinth'
+    digest: e013c71120cd83c5fb71b3b5283a43721a1a4bcf69c548034d5065b86cd13eaa
+    name: modrinth
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/modrinth-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-31"
     created: "2026-08-04T19:13:20.101103+02:00"
@@ -8211,6 +9771,21 @@ entries:
     version: 2026.7.29
   msedge:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.948503+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''msedge'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/msedge'
+    digest: 98a6e72e62810846666a2d925c6c92eeaf19d5acd64e90a1709386c090b19fdc
+    name: msedge
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/msedge-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.103817+02:00"
     dependencies:
@@ -8256,6 +9831,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/msedge-2026.7.29.tgz
     version: 2026.7.29
   mstream:
+  - apiVersion: v2
+    appVersion: "2026-08-31"
+    created: "2026-12-11T00:37:10.953489+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mstream'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/mstream'
+    digest: 7c223723874b49c6520e49b99f49f2f4b3249a5e66246ec2dc898d910f6bfc18
+    name: mstream
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mstream-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-08"
     created: "2026-08-04T19:13:20.108628+02:00"
@@ -8347,6 +9937,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/mstream-0.2.1.tgz
     version: 0.2.1
   mullvad-browser:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.959324+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mullvad-browser'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/mullvad-browser'
+    digest: 43e8c7c918280ca5fadcd9979b5a0312c9dde42fd776b47fc3e134469f78cb86
+    name: mullvad-browser
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mullvad-browser-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:20.114039+02:00"
@@ -8440,6 +10045,21 @@ entries:
   mylar3:
   - apiVersion: v2
     appVersion: "2026-04-06"
+    created: "2026-12-11T00:37:10.963689+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mylar3'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/mylar3'
+    digest: 9bf3c0fdf960ea7a1377db3d51478ef044942b057a0c48029ae3ced558f43e90
+    name: mylar3
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mylar3-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-04-06"
     created: "2026-08-04T19:13:20.120817+02:00"
     dependencies:
     - name: base-chart
@@ -8529,6 +10149,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/mylar3-0.2.1.tgz
     version: 0.2.1
   mysql-workbench:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.968947+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''mysql-workbench'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/mysql-workbench'
+    digest: 98d7f04f4ca5b28ff624c6d500ccff6a397c2759dca44f4cd6ede110fdc65656
+    name: mysql-workbench
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/mysql-workbench-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-18"
     created: "2026-08-04T19:13:20.128549+02:00"
@@ -8759,6 +10394,21 @@ entries:
     version: 0.2.1
   netbox:
   - apiVersion: v2
+    appVersion: "2026-11-25"
+    created: "2026-12-11T00:37:10.981333+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''netbox'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/netbox'
+    digest: 4b3e5447b2424bd1259da186e8ed6d31da9d3037b7e1970154defb482d6ad9cf
+    name: netbox
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/netbox-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-01-05"
     created: "2026-08-04T19:13:20.14372+02:00"
     dependencies:
@@ -8849,6 +10499,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/netbox-0.2.1.tgz
     version: 0.2.1
   nextcloud:
+  - apiVersion: v2
+    appVersion: "2026-10-14"
+    created: "2026-12-11T00:37:10.985673+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''nextcloud'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/nextcloud'
+    digest: 6f1d76b13456a9e874d62824fd041f8b5eaee552c89a2f9d86237aca1b252a27
+    name: nextcloud
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/nextcloud-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-07-10"
     created: "2026-08-04T19:13:20.149407+02:00"
@@ -8942,6 +10607,21 @@ entries:
   nginx:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.990952+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''nginx'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/nginx'
+    digest: 1535759a374465d0dab4ae25a7721fe4fa0cfda6721000c59cde4583c82e88e4
+    name: nginx
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/nginx-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.153931+02:00"
     dependencies:
     - name: base-chart
@@ -9033,6 +10713,21 @@ entries:
   ngircd:
   - apiVersion: v2
     appVersion: "2024-10-14"
+    created: "2026-12-11T00:37:10.995953+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ngircd'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/ngircd'
+    digest: c4dc678e1d1f79ac27491118e601b0b2e7d11a7f8547326c81abe0b41eaac407
+    name: ngircd
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ngircd-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2024-10-14"
     created: "2026-08-04T19:13:20.159804+02:00"
     dependencies:
     - name: base-chart
@@ -9121,7 +10816,38 @@ entries:
     urls:
     - https://ekavallieri.github.io/public-helm-charts/ngircd-0.2.1.tgz
     version: 0.2.1
+  nomacs:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:10.998506+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''nomacs'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/nomacs'
+    digest: 66ba2f6f46415843b0a4ffb7974c01e3a5c9439bcec1f09f0995e499e75eb65b
+    name: nomacs
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/nomacs-2026.12.11.tgz
+    version: 2026.12.11
   nzbget:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:10.999152+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''nzbget'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/nzbget'
+    digest: 5916924f014720bdd255733516ffb5bc71f4b5e78eb039dc27f729d3b732246a
+    name: nzbget
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/nzbget-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.162168+02:00"
@@ -9168,6 +10894,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/nzbget-2026.7.29.tgz
     version: 2026.7.29
   nzbhydra2:
+  - apiVersion: v2
+    appVersion: "2024-07-18"
+    created: "2026-12-11T00:37:11.004148+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''nzbhydra2'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/nzbhydra2'
+    digest: e31fb08aba381bf91fe0da9fae11edf4d54ba622c61589ed69952cb0783da317
+    name: nzbhydra2
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/nzbhydra2-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-07-18"
     created: "2026-08-04T19:13:20.167625+02:00"
@@ -9260,6 +11001,21 @@ entries:
     version: 0.2.1
   obsidian:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.007407+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''obsidian'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/obsidian'
+    digest: b46bf694d0db52cfc2659a9008bb0ebc4f04c1f9906e46d8be631a1214ecc0e6
+    name: obsidian
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/obsidian-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:20.169964+02:00"
     dependencies:
@@ -9305,6 +11061,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/obsidian-2026.7.29.tgz
     version: 2026.7.29
   ombi:
+  - apiVersion: v2
+    appVersion: "2024-07-08"
+    created: "2026-12-11T00:37:11.012169+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ombi'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/ombi'
+    digest: a1b4e7eda8cbafc2795453480b9083f49da33d0d8370944cca39f0de3a0d38b4
+    name: ombi
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ombi-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-07-08"
     created: "2026-08-04T19:13:20.17512+02:00"
@@ -9397,6 +11168,21 @@ entries:
     version: 0.2.1
   onlyoffice:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.015448+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''onlyoffice'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/onlyoffice'
+    digest: 96ea03e7745df8c32f4327925713450641a4d9f8bef4a3842f05f5cb25a28f9e
+    name: onlyoffice
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/onlyoffice-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:20.177783+02:00"
     dependencies:
@@ -9443,6 +11229,21 @@ entries:
     version: 2026.7.29
   openshot:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.018104+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''openshot'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/openshot'
+    digest: 0c7e57b5a9eb507ff2e3559d062f8f77b4fc5bbde07e06b75fd3908d5a348d06
+    name: openshot
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/openshot-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-03"
     created: "2026-08-04T19:13:20.18051+02:00"
     dependencies:
@@ -9488,6 +11289,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/openshot-2026.7.29.tgz
     version: 2026.7.29
   openssh-server:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.023221+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''openssh-server'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/openssh-server'
+    digest: 1de6d4df0dda1a9f44220e85b43a779b154cd27297635fb2ff98554e120b2a91
+    name: openssh-server
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/openssh-server-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.18701+02:00"
@@ -9627,6 +11443,21 @@ entries:
   opera:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:11.030176+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''opera'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/opera'
+    digest: 93ab1562365bf84202971398ff73317a70dd86f2303f38e8c5c55ba89bc1187a
+    name: opera
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/opera-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.194886+02:00"
     dependencies:
     - name: base-chart
@@ -9717,6 +11548,21 @@ entries:
     version: 0.2.1
   orcaslicer:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.032891+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''orcaslicer'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/orcaslicer'
+    digest: 883e5507aa2e958a500f02002a74163b02d873b0a8309483d906ac573744871d
+    name: orcaslicer
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/orcaslicer-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-20"
     created: "2026-08-04T19:13:20.19757+02:00"
     dependencies:
@@ -9762,6 +11608,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/orcaslicer-2026.7.29.tgz
     version: 2026.7.29
   oscam:
+  - apiVersion: v2
+    appVersion: "2026-07-17"
+    created: "2026-12-11T00:37:11.038008+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''oscam'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/oscam'
+    digest: b781fca6b4f5d8697a1207c2eb3d90ac0527b557394b8c727126ec71edbc7ef9
+    name: oscam
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/oscam-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-17"
     created: "2026-08-04T19:13:20.202727+02:00"
@@ -9901,6 +11762,21 @@ entries:
   pairdrop:
   - apiVersion: v2
     appVersion: "2025-07-05"
+    created: "2026-12-11T00:37:11.045287+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pairdrop'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/pairdrop'
+    digest: 2c957479a50a4ba14587677e4ebb1fb1d564bc65061cd2f22ddcfbd17c6c82f9
+    name: pairdrop
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pairdrop-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-07-05"
     created: "2026-08-04T19:13:20.210279+02:00"
     dependencies:
     - name: base-chart
@@ -9992,6 +11868,21 @@ entries:
   pcsx2:
   - apiVersion: v2
     appVersion: "2026-04-29"
+    created: "2026-12-11T00:37:11.048492+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pcsx2'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/pcsx2'
+    digest: 5729ece9bf6c05ca37d359e28946698e8616cd3acefc1fa43335dbb681984ac8
+    name: pcsx2
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pcsx2-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-04-29"
     created: "2026-08-04T19:13:20.21321+02:00"
     dependencies:
     - name: base-chart
@@ -10036,6 +11927,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/pcsx2-2026.7.29.tgz
     version: 2026.7.29
   pelorus:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.05115+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pelorus'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/pelorus'
+    digest: 97b989479edc7f7bd8fedc32bf51bca99e41821b2a19c42ad99e436949f6e963
+    name: pelorus
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pelorus-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-19"
     created: "2026-08-04T19:13:20.219305+02:00"
@@ -10082,6 +11988,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/pelorus-2026.7.29.tgz
     version: 2026.7.29
   phpmyadmin:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.056237+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''phpmyadmin'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/phpmyadmin'
+    digest: e83023f007f265ff20725f729cf19e2a93805377681e71a2fdee3d84018354e2
+    name: phpmyadmin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/phpmyadmin-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.224393+02:00"
@@ -10174,6 +12095,21 @@ entries:
     version: 0.2.1
   pidgin:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:11.060447+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pidgin'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/pidgin'
+    digest: 8949d7321ad969b36d4d833ddb6eb8db7e9b5d55d4ad7da420dac51fcd511a1e
+    name: pidgin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pidgin-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.230131+02:00"
     dependencies:
@@ -10265,6 +12201,21 @@ entries:
     version: 0.2.1
   piper:
   - apiVersion: v2
+    appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:11.063949+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''piper'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/piper'
+    digest: 89f1c225dbc23533a549bb288bb6c07e18576a26b99cfb6881e858526e644cc9
+    name: piper
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/piper-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2025-08-29"
     created: "2026-08-04T19:13:20.232662+02:00"
     dependencies:
@@ -10310,6 +12261,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/piper-2026.7.29.tgz
     version: 2026.7.29
   piwigo:
+  - apiVersion: v2
+    appVersion: "2026-10-21"
+    created: "2026-12-11T00:37:11.069483+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''piwigo'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/piwigo'
+    digest: 381664d32b586b37e10240e811b5544de8fa7892c3c7ef4ee6a8129eb7d77f8a
+    name: piwigo
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/piwigo-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-01-04"
     created: "2026-08-04T19:13:20.238261+02:00"
@@ -10402,6 +12368,21 @@ entries:
     version: 0.2.1
   planka:
   - apiVersion: v2
+    appVersion: "2026-08-24"
+    created: "2026-12-11T00:37:11.072276+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''planka'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/planka'
+    digest: 5b112bc98f81bf02e8b35b6f391b715a25f1e384881414276f7202274fec1a09
+    name: planka
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/planka-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.240742+02:00"
     dependencies:
@@ -10447,6 +12428,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/planka-2026.7.29.tgz
     version: 2026.7.29
   plex:
+  - apiVersion: v2
+    appVersion: "2026-07-06"
+    created: "2026-12-11T00:37:11.077457+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''plex'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/plex'
+    digest: e6f2a6e989ec4ecf9810f96c4e02387031eb6efed0b2ab65b390ce40fd000da6
+    name: plex
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/plex-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-06"
     created: "2026-08-04T19:13:20.246005+02:00"
@@ -10585,6 +12581,21 @@ entries:
     version: 0.2.1
   ppsspp:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.081854+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ppsspp'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/ppsspp'
+    digest: fdc74a86967a8ccdb910518ac5e01497ae22f9db9ffea8393c7125cb7a1402fd
+    name: ppsspp
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ppsspp-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-01-12"
     created: "2026-08-04T19:13:20.251333+02:00"
     dependencies:
@@ -10630,6 +12641,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/ppsspp-2026.7.29.tgz
     version: 2026.7.29
   projectsend:
+  - apiVersion: v2
+    appVersion: "2026-10-22"
+    created: "2026-12-11T00:37:11.086831+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''projectsend'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/projectsend'
+    digest: daaad1b895ea162b7956ec1e153647792ce09e78ced4c5e130b0b1defe7ed698
+    name: projectsend
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/projectsend-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-12-14"
     created: "2026-08-04T19:13:20.256145+02:00"
@@ -10721,6 +12747,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/projectsend-0.2.1.tgz
     version: 0.2.1
   prowlarr:
+  - apiVersion: v2
+    appVersion: "2026-10-19"
+    created: "2026-12-11T00:37:11.092274+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''prowlarr'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/prowlarr'
+    digest: 79fb9be7106718c85ce2db0aac45646d8b495b5fea4b8ccf171bc3814cd109f9
+    name: prowlarr
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/prowlarr-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:20.260905+02:00"
@@ -10814,6 +12855,21 @@ entries:
   pwndrop:
   - apiVersion: v2
     appVersion: "2026-07-17"
+    created: "2026-12-11T00:37:11.097073+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pwndrop'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/pwndrop'
+    digest: d5500479c59bfb6a1617807c90c5fd1df3108d2c35cb51ef690d62acdfb78b12
+    name: pwndrop
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pwndrop-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-17"
     created: "2026-08-04T19:13:20.266383+02:00"
     dependencies:
     - name: base-chart
@@ -10904,6 +12960,21 @@ entries:
     version: 0.2.1
   pycharm:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.100317+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pycharm'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/pycharm'
+    digest: 10fe6e13d5d08b250e4519f044b9259717aa63202921a8aa4d2a8cd20d0a6fdd
+    name: pycharm
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pycharm-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.268861+02:00"
     dependencies:
@@ -10949,6 +13020,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/pycharm-2026.7.29.tgz
     version: 2026.7.29
   pydio-cells:
+  - apiVersion: v2
+    appVersion: "2026-07-17"
+    created: "2026-12-11T00:37:11.105513+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pydio-cells'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/pydio-cells'
+    digest: 3f2157f32e1dde331cfa721c3d54a6976748862eee125268e4e3d7357ccb85f7
+    name: pydio-cells
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pydio-cells-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-17"
     created: "2026-08-04T19:13:20.274489+02:00"
@@ -11040,6 +13126,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/pydio-cells-0.2.1.tgz
     version: 0.2.1
   pyload-ng:
+  - apiVersion: v2
+    appVersion: "2026-11-24"
+    created: "2026-12-11T00:37:11.110142+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''pyload-ng'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/pyload-ng'
+    digest: 39418a12a335954defeff01de83c79a9ef4769720eab5a1a69d0ea4ff8eac3b0
+    name: pyload-ng
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/pyload-ng-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-01-09"
     created: "2026-08-04T19:13:20.280845+02:00"
@@ -11179,6 +13280,21 @@ entries:
   qbittorrent:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.117016+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''qbittorrent'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/qbittorrent'
+    digest: e2422273136c422ab1992ba5da215c7c941d5ae6d1ac1e8cf80beb235df666f4
+    name: qbittorrent
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/qbittorrent-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.28944+02:00"
     dependencies:
     - name: base-chart
@@ -11268,6 +13384,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/qbittorrent-0.2.1.tgz
     version: 0.2.1
   qdirstat:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.12214+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''qdirstat'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/qdirstat'
+    digest: 920d19dc28999d02778805b4f597e9f8033d4425b883e0b9432d128a50d80ef2
+    name: qdirstat
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/qdirstat-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-19"
     created: "2026-08-04T19:13:20.295196+02:00"
@@ -11452,6 +13583,21 @@ entries:
     version: 0.2.1
   radarr:
   - apiVersion: v2
+    appVersion: "2026-10-19"
+    created: "2026-12-11T00:37:11.130814+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''radarr'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/radarr'
+    digest: 8ce998e8e13471a1ab09ba0400d3278b81ad81a99c0d3800a31ce4fd8a876b5f
+    name: radarr
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/radarr-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:20.306021+02:00"
     dependencies:
@@ -11544,6 +13690,21 @@ entries:
   raneto:
   - apiVersion: v2
     appVersion: "2025-09-16"
+    created: "2026-12-11T00:37:11.13593+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''raneto'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/raneto'
+    digest: 4662b5e2634b9c25ef0b55d0196d8fc107773e03bc9a35d1e82e530595945b4d
+    name: raneto
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/raneto-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-09-16"
     created: "2026-08-04T19:13:20.311207+02:00"
     dependencies:
     - name: base-chart
@@ -11633,6 +13794,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/raneto-0.2.1.tgz
     version: 0.2.1
   rawtherapee:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.138687+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''rawtherapee'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/rawtherapee'
+    digest: 94edd182ba8aa02942fc4907239b58841b9d2f3123a62e12ddc306c34e9db1af
+    name: rawtherapee
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/rawtherapee-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-26"
     created: "2026-08-04T19:13:20.313729+02:00"
@@ -11773,6 +13949,21 @@ entries:
   remmina:
   - apiVersion: v2
     appVersion: "2026-06-20"
+    created: "2026-12-11T00:37:11.148124+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''remmina'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/remmina'
+    digest: e7cf44c35c72502e3489f07570a41e3e62c61146c9d347340e308dfb804917da
+    name: remmina
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/remmina-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-06-20"
     created: "2026-08-04T19:13:20.323898+02:00"
     dependencies:
     - name: base-chart
@@ -11862,6 +14053,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/remmina-0.2.1.tgz
     version: 0.2.1
   resilio-sync:
+  - apiVersion: v2
+    appVersion: "2024-08-21"
+    created: "2026-12-11T00:37:11.152656+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''resilio-sync'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/resilio-sync'
+    digest: 83f251406e9da59f15a97f812c9298cc6a58e398026251195d23b676bb57d277
+    name: resilio-sync
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/resilio-sync-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2024-08-21"
     created: "2026-08-04T19:13:20.329017+02:00"
@@ -11955,6 +14161,21 @@ entries:
   retroarch:
   - apiVersion: v2
     appVersion: "2026-04-19"
+    created: "2026-12-11T00:37:11.15577+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''retroarch'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/retroarch'
+    digest: b1ecad5555e321a01d2f3928e10f578656d04c63179e888aff0009f853281db2
+    name: retroarch
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/retroarch-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-04-19"
     created: "2026-08-04T19:13:20.331794+02:00"
     dependencies:
     - name: base-chart
@@ -12001,6 +14222,21 @@ entries:
   rpcs3:
   - apiVersion: v2
     appVersion: "2026-07-30"
+    created: "2026-12-11T00:37:11.158198+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''rpcs3'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/rpcs3'
+    digest: 313156bf802bcb7bc99ca6e8bd25db60c6fde29617a8272194167777d70ecb9b
+    name: rpcs3
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/rpcs3-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-30"
     created: "2026-08-04T19:13:20.334932+02:00"
     dependencies:
     - name: base-chart
@@ -12045,6 +14281,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/rpcs3-2026.7.29.tgz
     version: 2026.7.29
   rsnapshot:
+  - apiVersion: v2
+    appVersion: "2025-02-01"
+    created: "2026-12-11T00:37:11.163483+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''rsnapshot'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/rsnapshot'
+    digest: 0b487e23c35069e516f13af8e19be98c9ba02492982067fc0c6eaf6c23ea5127
+    name: rsnapshot
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/rsnapshot-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-02-01"
     created: "2026-08-04T19:13:20.34015+02:00"
@@ -12137,6 +14388,21 @@ entries:
     version: 0.2.1
   rustdesk:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.165951+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''rustdesk'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/rustdesk'
+    digest: 81e156fc7115fa945c271a07f2e32b5042c082712c3bfb43442a2091f928e29f
+    name: rustdesk
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/rustdesk-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.344461+02:00"
     dependencies:
@@ -12182,6 +14448,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/rustdesk-2026.7.29.tgz
     version: 2026.7.29
   sabnzbd:
+  - apiVersion: v2
+    appVersion: "2026-07-04"
+    created: "2026-12-11T00:37:11.1712+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''sabnzbd'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/sabnzbd'
+    digest: 5e3d0b789bea65d676708884798e36593927c8d0abdca7b23c52947b033c5d3f
+    name: sabnzbd
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/sabnzbd-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-04"
     created: "2026-08-04T19:13:20.350142+02:00"
@@ -12274,6 +14555,21 @@ entries:
     version: 0.2.1
   scummvm:
   - apiVersion: v2
+    appVersion: "2026-09-22"
+    created: "2026-12-11T00:37:11.173889+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''scummvm'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/scummvm'
+    digest: 934cbb66f57b58ff0ce9040201dcfad7413477ef921dea7ac242333564158204
+    name: scummvm
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/scummvm-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-20"
     created: "2026-08-04T19:13:20.353138+02:00"
     dependencies:
@@ -12320,6 +14616,21 @@ entries:
     version: 2026.7.29
   sealskin:
   - apiVersion: v2
+    appVersion: "2026-10-20"
+    created: "2026-12-11T00:37:11.177276+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''sealskin'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/sealskin'
+    digest: ad769c08b1fe7180e2e338f9b30eb899719857f3b49b82c769cc1bbd29a90d8b
+    name: sealskin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/sealskin-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-02-11"
     created: "2026-08-04T19:13:20.355895+02:00"
     dependencies:
@@ -12365,6 +14676,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/sealskin-2026.7.29.tgz
     version: 2026.7.29
   series-troxide:
+  - apiVersion: v2
+    appVersion: "2023-09-16"
+    created: "2026-12-11T00:37:11.181795+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''series-troxide'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/series-troxide'
+    digest: 876781b492c58a8f417cff514a2544aa4a9dd4ee22751be901f246a5b5a984e6
+    name: series-troxide
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/series-troxide-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2023-09-16"
     created: "2026-08-04T19:13:20.361196+02:00"
@@ -12457,6 +14783,21 @@ entries:
     version: 0.2.1
   shadps4:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.185251+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''shadps4'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/shadps4'
+    digest: ac9c11f43e7a20690f9e0892dd7797f5d98408a6f7a2684401f5118c9b1b847c
+    name: shadps4
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/shadps4-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-02-25"
     created: "2026-08-04T19:13:20.364417+02:00"
     dependencies:
@@ -12502,6 +14843,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/shadps4-2026.7.29.tgz
     version: 2026.7.29
   shotcut:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.187759+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''shotcut'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/shotcut'
+    digest: 519d14b9556b25de61837e1dc38e5adbb5849ab82e621b5890d508c30267979e
+    name: shotcut
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/shotcut-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-30"
     created: "2026-08-04T19:13:20.366925+02:00"
@@ -12596,6 +14952,21 @@ entries:
   sickgear:
   - apiVersion: v2
     appVersion: "2025-07-09"
+    created: "2026-12-11T00:37:11.194414+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''sickgear'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/sickgear'
+    digest: 60f9c13e3ca6065126315f1b61c8bde3c19675c030b1c9616d897307a73fa3f6
+    name: sickgear
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/sickgear-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-07-09"
     created: "2026-08-04T19:13:20.375082+02:00"
     dependencies:
     - name: base-chart
@@ -12686,6 +15057,21 @@ entries:
     version: 0.2.1
   signal:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.197174+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''signal'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/signal'
+    digest: 6f8583745d88b2756b8dcd1be55808d679110e3d6c24fc290ec72de2d1f52fdb
+    name: signal
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/signal-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.377858+02:00"
     dependencies:
@@ -12731,6 +15117,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/signal-2026.7.29.tgz
     version: 2026.7.29
   smokeping:
+  - apiVersion: v2
+    appVersion: "2025-12-17"
+    created: "2026-12-11T00:37:11.201921+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''smokeping'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/smokeping'
+    digest: 5e0e016c72fe7b65e19497c95c51db8588d6c294bcbc8150ac19411f2a4e5802
+    name: smokeping
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/smokeping-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-12-17"
     created: "2026-08-04T19:13:20.382725+02:00"
@@ -12915,6 +15316,21 @@ entries:
     version: 0.2.1
   socket-proxy:
   - apiVersion: v2
+    appVersion: "2026-11-29"
+    created: "2026-12-11T00:37:11.209047+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''socket-proxy'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/socket-proxy'
+    digest: c57a91ef214496ec6b52b6c7b86f2a75c88e2789ff6fdb555e215b0028c0552b
+    name: socket-proxy
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/socket-proxy-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-15"
     created: "2026-08-04T19:13:20.389986+02:00"
     dependencies:
@@ -12960,6 +15376,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/socket-proxy-2026.7.29.tgz
     version: 2026.7.29
   sonarr:
+  - apiVersion: v2
+    appVersion: "2026-10-19"
+    created: "2026-12-11T00:37:11.214129+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''sonarr'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/sonarr'
+    digest: 8fd4085cc04116af9b6d310966d3c05cf2dac75e80e3d9e31629d036ff77d556
+    name: sonarr
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/sonarr-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-09"
     created: "2026-08-04T19:13:20.420698+02:00"
@@ -13053,6 +15484,21 @@ entries:
   speedtest-tracker:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.216706+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''speedtest-tracker'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/speedtest-tracker'
+    digest: 26d7a4ac61f1854cb74f7bc9fba3540b4b0f4eda1e1e3ec9567f39b854de126e
+    name: speedtest-tracker
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/speedtest-tracker-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.423779+02:00"
     dependencies:
     - name: base-chart
@@ -13097,6 +15543,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/speedtest-tracker-2026.7.29.tgz
     version: 2026.7.29
   spotube:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.220057+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''spotube'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/spotube'
+    digest: 21af5ad7dd55c230fee1b54dce0624fc1cd509310d539bfaed70c33ba474b705
+    name: spotube
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/spotube-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.426782+02:00"
@@ -13143,6 +15604,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/spotube-2026.7.29.tgz
     version: 2026.7.29
   sqlitebrowser:
+  - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:11.224737+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''sqlitebrowser'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/sqlitebrowser'
+    digest: 1c6adf5b71e5468e3b5b4c2f22c109848126dc316d110084f85efc902ce64a61
+    name: sqlitebrowser
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/sqlitebrowser-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.431815+02:00"
@@ -13234,6 +15710,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/sqlitebrowser-0.2.1.tgz
     version: 0.2.1
   steam:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.228182+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''steam'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/steam'
+    digest: 823a71fd06152d478b9c3dfd161e315bc812ac987aea9109654309b8461eb92b
+    name: steam
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/steam-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-02-04"
     created: "2026-08-04T19:13:20.434934+02:00"
@@ -13327,6 +15818,21 @@ entries:
     version: 0.2.1
   swag:
   - apiVersion: v2
+    appVersion: "2026-10-20"
+    created: "2026-12-11T00:37:11.235622+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''swag'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/swag'
+    digest: df10652257658538de9d880fe100a0dbca36a0d1115510ecef533cb3e574df46
+    name: swag
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/swag-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-07-10"
     created: "2026-08-04T19:13:20.442821+02:00"
     dependencies:
@@ -13419,6 +15925,21 @@ entries:
   synclounge:
   - apiVersion: v2
     appVersion: "2026-07-15"
+    created: "2026-12-11T00:37:11.240281+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''synclounge'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/synclounge'
+    digest: dc1ca95ebcdaf36ebc665f7e5eda72f1985efeb606c46151e6c4ad083ecbd135
+    name: synclounge
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/synclounge-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-15"
     created: "2026-08-04T19:13:20.447508+02:00"
     dependencies:
     - name: base-chart
@@ -13508,6 +16029,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/synclounge-0.2.1.tgz
     version: 0.2.1
   syncthing:
+  - apiVersion: v2
+    appVersion: "2026-09-10"
+    created: "2026-12-11T00:37:11.245582+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''syncthing'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/syncthing'
+    digest: d6a9faa8459f166fff96d3ab19fa29b62aae01b3ceb9e22ab76f73ccaec0aa3c
+    name: syncthing
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/syncthing-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-03"
     created: "2026-08-04T19:13:20.453527+02:00"
@@ -13601,6 +16137,21 @@ entries:
   syslog-ng:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.25098+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''syslog-ng'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/syslog-ng'
+    digest: de8cb190a7fca327d80059ff215a5ae036a02aa9bc2af9b509de2f64b02f7619
+    name: syslog-ng
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/syslog-ng-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.459141+02:00"
     dependencies:
     - name: base-chart
@@ -13690,6 +16241,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/syslog-ng-0.2.1.tgz
     version: 0.2.1
   tautulli:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.255675+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''tautulli'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/tautulli'
+    digest: e41350f3ced08f906b1dffab12587ad501c2ba5f2a575276cc123e0587aec5de
+    name: tautulli
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/tautulli-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.463919+02:00"
@@ -13782,6 +16348,21 @@ entries:
     version: 0.2.1
   telegram:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.259073+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''telegram'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/telegram'
+    digest: d5cd12bc095ee91e27a15a1a30006e65c6c07b4289ccb9b3582d59ed604ab6f2
+    name: telegram
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/telegram-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.466989+02:00"
     dependencies:
@@ -13827,6 +16408,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/telegram-2026.7.29.tgz
     version: 2026.7.29
   thelounge:
+  - apiVersion: v2
+    appVersion: "2025-07-27"
+    created: "2026-12-11T00:37:11.264203+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''thelounge'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/thelounge'
+    digest: 2b371da717f2c9a5ca201c81c96bf055c2a1b0f30bd6df0b21a0164f85d85b4e
+    name: thelounge
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/thelounge-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-07-27"
     created: "2026-08-04T19:13:20.471897+02:00"
@@ -13920,6 +16516,21 @@ entries:
   thunderbird:
   - apiVersion: v2
     appVersion: "2026-05-31"
+    created: "2026-12-11T00:37:11.266976+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''thunderbird'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/thunderbird'
+    digest: 50d408670fe3acb3b183260c7b1459d8a69f62699e1e55e999b250f34e7450f3
+    name: thunderbird
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/thunderbird-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-05-31"
     created: "2026-08-04T19:13:20.474836+02:00"
     dependencies:
     - name: base-chart
@@ -13964,6 +16575,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/thunderbird-2026.7.29.tgz
     version: 2026.7.29
   transmission:
+  - apiVersion: v2
+    appVersion: "2026-12-07"
+    created: "2026-12-11T00:37:11.272429+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''transmission'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/transmission'
+    digest: edbb631daed938393b8d6f0681a0ec89aad0f0fb5c9958709b4338fff999e40a
+    name: transmission
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/transmission-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-05-31"
     created: "2026-08-04T19:13:20.479899+02:00"
@@ -14057,6 +16683,21 @@ entries:
   tvheadend:
   - apiVersion: v2
     appVersion: "2024-06-25"
+    created: "2026-12-11T00:37:11.277175+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''tvheadend'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/tvheadend'
+    digest: 1fbf59026488ad67261ba589b829d38f483168c4d22552fe7e4f2dddfe6d49ff
+    name: tvheadend
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/tvheadend-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2024-06-25"
     created: "2026-08-04T19:13:20.486117+02:00"
     dependencies:
     - name: base-chart
@@ -14146,6 +16787,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/tvheadend-0.2.1.tgz
     version: 0.2.1
   ubooquity:
+  - apiVersion: v2
+    appVersion: "2025-07-27"
+    created: "2026-12-11T00:37:11.282394+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ubooquity'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/ubooquity'
+    digest: db7473bbc7f8613eb524846c7a9d0c677435f3fee989df2913cca6338349ac77
+    name: ubooquity
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ubooquity-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-07-27"
     created: "2026-08-04T19:13:20.491795+02:00"
@@ -14239,6 +16895,21 @@ entries:
   ungoogled-chromium:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:11.284936+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''ungoogled-chromium'' service, please refer
+      to the documentation at: https://ekavallieri.github.io/public-helm-charts/ungoogled-chromium'
+    digest: f52a9daa7af4c0cb05d12ee8356d5dedb15207cd957334dd78ca41295b41520d
+    name: ungoogled-chromium
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/ungoogled-chromium-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.494177+02:00"
     dependencies:
     - name: base-chart
@@ -14329,6 +17000,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/unifi-controller-0.2.1.tgz
     version: 0.2.1
   unifi-network-application:
+  - apiVersion: v2
+    appVersion: "2026-07-14"
+    created: "2026-12-11T00:37:11.292787+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''unifi-network-application'' service, please
+      refer to the documentation at: https://ekavallieri.github.io/public-helm-charts/unifi-network-application'
+    digest: 7755a4d23a750c7aa07d3d5c5742cfe53cd5ee6c7a59fdfbd2d57e9f70347193
+    name: unifi-network-application
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/unifi-network-application-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-20"
     created: "2026-08-04T19:13:20.503379+02:00"
@@ -14422,6 +17108,21 @@ entries:
   vivaldi:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:11.296461+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''vivaldi'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/vivaldi'
+    digest: cfec5c36252071cc5a68c4cb9fcc3cb385d8f6bc28a9662bdca18ea996211386
+    name: vivaldi
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/vivaldi-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.505876+02:00"
     dependencies:
     - name: base-chart
@@ -14466,6 +17167,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/vivaldi-2026.7.29.tgz
     version: 2026.7.29
   vlc:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.299185+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''vlc'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/vlc'
+    digest: e9737d143efc78165d2ebf422cda8625ad89bc9aff20ac337490e95340f857b9
+    name: vlc
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/vlc-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-03-30"
     created: "2026-08-04T19:13:20.508808+02:00"
@@ -14513,6 +17229,21 @@ entries:
     version: 2026.7.29
   vscode:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.302638+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''vscode'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/vscode'
+    digest: 012578b4dc5256404fc5015fc886d83773235f485e8529bb43263f57a4f552e4
+    name: vscode
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/vscode-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.511165+02:00"
     dependencies:
@@ -14558,6 +17289,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/vscode-2026.7.29.tgz
     version: 2026.7.29
   vscodium:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.307385+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''vscodium'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/vscodium'
+    digest: 72b26dc24c611d88e798707c3856b956eaa95b6dc7953eb3748b9cd21f1e541d
+    name: vscodium
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/vscodium-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.51604+02:00"
@@ -14651,6 +17397,21 @@ entries:
   vscodium-web:
   - apiVersion: v2
     appVersion: "2026-06-24"
+    created: "2026-12-11T00:37:11.311215+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''vscodium-web'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/vscodium-web'
+    digest: 96e238835306b98de839d67d23dc2b34b74f81911a570aa265e20f2ab8062adf
+    name: vscodium-web
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/vscodium-web-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-06-24"
     created: "2026-08-04T19:13:20.518447+02:00"
     dependencies:
     - name: base-chart
@@ -14695,6 +17456,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/vscodium-web-2026.7.29.tgz
     version: 2026.7.29
   webcord:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.315988+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''webcord'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/webcord'
+    digest: bc4b06b6689f1c7e2fede71db2073cbf41d6fb241fd6e3bae02e81a573e64036
+    name: webcord
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/webcord-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-04"
     created: "2026-08-04T19:13:20.524679+02:00"
@@ -14788,6 +17564,21 @@ entries:
   webgrabplus:
   - apiVersion: v2
     appVersion: "2025-09-14"
+    created: "2026-12-11T00:37:11.320954+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''webgrabplus'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/webgrabplus'
+    digest: b64688daefd05add1ffaa66aa997cde90c508cee562a041cab7ef7aeedf68ae0
+    name: webgrabplus
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/webgrabplus-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2025-09-14"
     created: "2026-08-04T19:13:20.52897+02:00"
     dependencies:
     - name: base-chart
@@ -14878,6 +17669,21 @@ entries:
     version: 0.2.1
   webstation:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:11.324161+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''webstation'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/webstation'
+    digest: aacb19195cafb107b0c8b42a00273f6ee3a4100de884a51cd97f506fa524251a
+    name: webstation
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/webstation-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-05-05"
     created: "2026-08-04T19:13:20.532142+02:00"
     dependencies:
@@ -14923,6 +17729,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/webstation-2026.7.29.tgz
     version: 2026.7.29
   webtop:
+  - apiVersion: v2
+    appVersion: "2026-12-06"
+    created: "2026-12-11T00:37:11.328878+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''webtop'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/webtop'
+    digest: 0d2de208f704a27f025bc4e094947eabf193eb0b814e691bc1293173bb718505
+    name: webtop
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/webtop-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.537478+02:00"
@@ -15015,6 +17836,21 @@ entries:
     version: 0.2.1
   weixin:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.332323+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''weixin'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/weixin'
+    digest: 5a539ed975e268131f5037d57f95c0241ac25307468ff4e6006d254be6a7060f
+    name: weixin
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/weixin-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-29"
     created: "2026-08-04T19:13:20.540449+02:00"
     dependencies:
@@ -15060,6 +17896,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/weixin-2026.7.29.tgz
     version: 2026.7.29
   wikijs:
+  - apiVersion: v2
+    appVersion: "2026-10-10"
+    created: "2026-12-11T00:37:11.336798+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''wikijs'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/wikijs'
+    digest: 0745beb1674a8a1787801ce473f823c6fb6a6116f94f140a51870afac6109ba3
+    name: wikijs
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/wikijs-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-10-14"
     created: "2026-08-04T19:13:20.547286+02:00"
@@ -15152,6 +18003,21 @@ entries:
     version: 0.2.1
   winegui:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.340147+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''winegui'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/winegui'
+    digest: 15c1b9b609e98da362d0844684452ed5230b57f2de5968454024de686a48fe7e
+    name: winegui
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/winegui-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-04-22"
     created: "2026-08-04T19:13:20.550157+02:00"
     dependencies:
@@ -15197,6 +18063,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/winegui-2026.7.29.tgz
     version: 2026.7.29
   wireguard:
+  - apiVersion: v2
+    appVersion: "2026-11-01"
+    created: "2026-12-11T00:37:11.344611+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''wireguard'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/wireguard'
+    digest: de857dad4e8cfc24c80de8446287717609440c0dbf1cda0fe51c9ad47d57eafa
+    name: wireguard
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/wireguard-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.555353+02:00"
@@ -15289,6 +18170,21 @@ entries:
     version: 0.2.1
   wireshark:
   - apiVersion: v2
+    appVersion: "2026-12-05"
+    created: "2026-12-11T00:37:11.350076+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''wireshark'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/wireshark'
+    digest: 1d2615406c3fe507b7aa62da45c9a0469742f7c0c66c123e32e115053994efaa
+    name: wireshark
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/wireshark-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-06-10"
     created: "2026-08-04T19:13:20.560433+02:00"
     dependencies:
@@ -15379,6 +18275,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/wireshark-0.2.1.tgz
     version: 0.2.1
   wps-office:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.355096+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''wps-office'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/wps-office'
+    digest: d92da04719a5ec841bd9fed6cba91262cf762bab52a2794d2e4f6eea0b9a32ba
+    name: wps-office
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/wps-office-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-11"
     created: "2026-08-04T19:13:20.565427+02:00"
@@ -15472,6 +18383,21 @@ entries:
   xbackbone:
   - apiVersion: v2
     appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.359896+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''xbackbone'' service, please refer to the
+      documentation at: https://ekavallieri.github.io/public-helm-charts/xbackbone'
+    digest: 422432273ceac544e774844d415d4a8eb79c58e2843a86f8f8ca27b8e528c4f2
+    name: xbackbone
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/xbackbone-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.570715+02:00"
     dependencies:
     - name: base-chart
@@ -15563,6 +18489,21 @@ entries:
   xemu:
   - apiVersion: v2
     appVersion: "2026-05-09"
+    created: "2026-12-11T00:37:11.363171+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''xemu'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/xemu'
+    digest: d105e4560a6f8ada5f54aadecbe8eb445414d4a45e944b20bd7ae503298a0f1e
+    name: xemu
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/xemu-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-05-09"
     created: "2026-08-04T19:13:20.573115+02:00"
     dependencies:
     - name: base-chart
@@ -15607,6 +18548,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/xemu-2026.7.29.tgz
     version: 2026.7.29
   yaak:
+  - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.369218+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''yaak'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/yaak'
+    digest: c7389f1f45987331701ec8b9376edd1185258ea0d9d9588d7206426129fbdc46
+    name: yaak
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/yaak-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-04-20"
     created: "2026-08-04T19:13:20.576382+02:00"
@@ -15653,6 +18609,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/yaak-2026.7.29.tgz
     version: 2026.7.29
   your-spotify:
+  - apiVersion: v2
+    appVersion: "2026-07-05"
+    created: "2026-12-11T00:37:11.372375+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''your-spotify'' service, please refer to
+      the documentation at: https://ekavallieri.github.io/public-helm-charts/your-spotify'
+    digest: f15465ef3e277aead9279fb86812655dcadbadcdf215ed4619757611ea5f9d4a
+    name: your-spotify
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/your-spotify-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2026-07-05"
     created: "2026-08-04T19:13:20.579261+02:00"
@@ -15747,6 +18718,21 @@ entries:
   zen:
   - apiVersion: v2
     appVersion: "2026-03-31"
+    created: "2026-12-11T00:37:11.377606+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''zen'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/zen'
+    digest: dd7b4c6d6395ccd462306993c40c59b67b593e389deed76d169023ab180e815d
+    name: zen
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/zen-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
+    appVersion: "2026-03-31"
     created: "2026-08-04T19:13:20.584998+02:00"
     dependencies:
     - name: base-chart
@@ -15791,6 +18777,21 @@ entries:
     - https://ekavallieri.github.io/public-helm-charts/zen-2026.7.29.tgz
     version: 2026.7.29
   znc:
+  - apiVersion: v2
+    appVersion: "2025-07-27"
+    created: "2026-12-11T00:37:11.382963+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''znc'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/znc'
+    digest: 84af00281c7e2cf462f1304eef879f5e86bb5bdb5ad3a80e689c2da540d79279
+    name: znc
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/znc-2026.12.11.tgz
+    version: 2026.12.11
   - apiVersion: v2
     appVersion: "2025-07-27"
     created: "2026-08-04T19:13:20.59005+02:00"
@@ -15883,6 +18884,21 @@ entries:
     version: 0.2.1
   zotero:
   - apiVersion: v2
+    appVersion: "2026-12-04"
+    created: "2026-12-11T00:37:11.385573+01:00"
+    dependencies:
+    - name: base-chart
+      repository: https://ekavallieri.github.io/public-helm-charts/
+      version: 0.5.0
+    description: 'This chart deploys the ''zotero'' service, please refer to the documentation
+      at: https://ekavallieri.github.io/public-helm-charts/zotero'
+    digest: e10308b1adf8ba9d6497102437b67e53b893b478fd8ace6dcbdd59979aa9ccbb
+    name: zotero
+    type: application
+    urls:
+    - https://ekavallieri.github.io/public-helm-charts/zotero-2026.12.11.tgz
+    version: 2026.12.11
+  - apiVersion: v2
     appVersion: "2026-03-30"
     created: "2026-08-04T19:13:20.592624+02:00"
     dependencies:
@@ -15927,4 +18943,4 @@ entries:
     urls:
     - https://ekavallieri.github.io/public-helm-charts/zotero-2026.7.29.tgz
     version: 2026.7.29
-generated: "2026-08-04T19:13:19.568142+02:00"
+generated: "2026-12-11T00:37:10.468855+01:00"
